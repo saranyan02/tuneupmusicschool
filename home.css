@@ -1,0 +1,475 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navigation{
+    background-color: #2c3e50;
+    font-family: "Open Sans", sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.menuicon{
+    font-size: 30px;
+}
+.menu-icon{
+    display: none;
+   }
+.navbar{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    align-items: center;
+    list-style-type: none;
+    column-gap: 15px;
+    margin: 0px;
+}
+.nav-link{
+    padding: 5px 10px 10px 5px;
+}
+.sidebar{
+    display: none;
+}
+.slider-img{
+    height: 90vh !important; 
+}
+.carousel-caption{
+      left: 0;
+      top: 38%;
+      right: 0;
+      bottom: 0;
+    }
+    .carousel-caption h1{
+      font-family: "Lato", sans-serif;
+      font-weight: 700;
+      font-size: 60px ;
+    }
+    .carousel-caption p{
+       font-family: "Open Sans", sans-serif;
+      font-size:20px;
+      padding: 0px 200px 0px;
+    }
+    .carousel-indicators .active{
+      background-color: white !important;
+    }
+    .carousel-indicators [data-bs-target]{
+        background-color: rgba(255, 255, 255, 0.548);
+    }
+     .bannerBtn{
+    background-color: #2C3E50;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 500;
+   }
+   .bannerBtn:hover{
+    background-color: #fff;
+    color: #2C3E50;
+    border: 1px solid #2C3E50;
+   }
+   .bi-music-note-beamed{
+    margin-right: 5px;
+   }
+   .sub-title{
+    font-family: "Birthstone", cursive;
+    color: #2c3e50;
+    font-size: 25px;
+    font-weight: 600 !important;
+   }
+   .main-title{
+    font-family: "Lato", sans-serif;
+    font-weight: 700; 
+    margin-bottom: 15px;
+   }
+   .content{
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    text-align: justify;
+   }
+   .about-sec{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #D1DCE7;
+   }
+   .about-img{
+    width: 100%;
+    position: relative;
+   }
+   .aboutsec1{
+    padding-right: 30px;
+   }
+   .aboutimg1{
+    width: 400px;
+    height: 300px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border: 10px solid white;
+   }
+   .aboutimg2{
+    width: 400px;
+    height: 300px;
+    position: absolute;
+    top: 150px;
+    right: 0;
+    border: 10px solid white;
+   }
+   .aboutsec2{
+    padding-left: 30px;
+   }
+   .courses{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #F8F9FA;
+   }
+   .card-title{
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 5px;
+   }
+   .card-box{
+    background-color: #2C3E50;
+    border-radius: 5px;
+   }
+   .card-box:hover .img-box img{
+    transform: scale(120%);
+   }
+   .courses-col{
+    /* column-gap: 60px; */
+    padding: 15px;
+   }
+   .card-content{
+    align-content: center;
+    padding-right: 20px;
+   }
+   .img-box{
+    align-content: center;
+   }
+   .left-col{
+    row-gap: 30px;
+    margin-right: 15px;
+   }
+   .right-col{
+    row-gap: 30px;
+    margin-left: 15px;
+   }
+   .why-choose-us{
+    background-color: #2C3E50;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    
+   }
+   .box-card{
+    background-color: #F8F9FA;
+    padding: 15px;
+    margin:10px;
+    border-radius: 5px;
+   }
+   .box-card h1{
+    font-weight: 700;
+    margin-bottom: 15px;
+   }
+   .box-card p{
+    font-weight: 500;
+   }
+   .testimonial{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #c1d0dfbd;
+   }
+   .arrow{
+    color:#2C3E50;
+    font-size: 30px;
+    background-color:#fff ;
+    padding-left: 5px;
+    padding-right: 5px;
+   }
+   .testimonial-card{
+    background-color: #2C3E50;
+    color: #fff;
+    text-align: center;
+    /* margin-left: 100px;
+    margin-right: 100px; */
+    padding: 70px 100px  50px 100px;
+   }
+    .testimonial-content{
+      font-size: 25px;
+      font-weight: 600;
+      margin-bottom: 35px;
+    }
+    .testimonial-box{
+      position: relative;
+    }
+    .bi-arrow-left-short{
+      position: absolute;
+      top: 44%;
+      left: -5px;
+      z-index: 1;
+    }
+    .bi-arrow-right-short{
+      position: absolute;
+      top: 44%;
+      right: -5px;
+      z-index: 1;
+    }
+   .testimonial-card img{
+    border-radius: 50px;
+    /* margin: 20px; */
+   }
+   .tes-sec{
+    margin-top: 30px;
+   }
+   #testimonialProfileImg{
+    margin-bottom: 15px;
+   }
+   .testimonialProfileImg{
+    border: 2px solid #D1DCE7;
+   }
+   .admission{
+    background-image: url('/ad-1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+    height: 75vh;
+    width: 100%;
+    position: relative;
+   }
+   .admission::before{
+    content: '';
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.329);
+    inset: 0;
+    z-index: 2;
+   }
+    .footer{
+      background-color: #2c3e50;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.603);
+      
+    }
+   .social-icon{
+    margin-bottom: 15px;
+   }
+    .footer-content{
+      font-size: 14px !important;
+      font-family: "Open Sans", sans-serif; 
+    }
+    .footer-menu{
+      list-style-type: none;
+    }
+    .footer-menu a{
+      text-decoration: none;
+      font-family: "Open Sans", sans-serif; 
+    }
+    .sub-footer{
+      padding-top: 15px;
+      background-color: #2c3e50;
+      font-family: "Open Sans", sans-serif; 
+    }
+@media (max-width: 768px) {
+   .nav-menu{
+    display: none !important;
+   }
+   .header{
+    justify-content: space-between;
+   }
+   .headercontainer{
+    padding: 10px 15px 15px 10px !important;
+   }
+   .menu-icon{
+    display: block;
+   }
+   .sidebar{
+   display: none;
+   font-family: "Open Sans", sans-serif; 
+   width: 100%;
+   position:fixed;
+   top: 0;
+   z-index: 10;
+   }
+   .first-sec{
+     background-color: rgba(0, 0, 0, 0.445);
+     height: 100vh;
+   }
+   .side-menu{
+    padding-top: 30px;
+    background-color: #2C3E50;
+    height: 100vh;
+   }
+   .menu-x{
+    padding-top: 20px;
+    background-color: #2C3E50;
+    height: 100vh;
+    text-align: center
+   }
+   .x-icon:hover{
+     cursor: pointer;
+   }
+   .slider-img{
+    height:500px !important; 
+}
+   .about-sec{
+    padding-top: 50px;
+    padding-bottom: 50px;
+   }
+   .aboutsec1{
+    padding-right: 0px;
+   }
+   .aboutsec2{
+    padding-left: 0px;
+   }
+   .carousel-caption p{
+       font-family: "Open Sans", sans-serif;
+      font-size:14px;
+      width:100%;
+      padding: 0px 100px 0px;
+    }
+    .about-img{
+    width: 100%;
+    height: 450px;
+    padding: 10px;
+    position: relative;
+   }
+   .aboutsec1{
+    padding: 20px;
+   }
+    .aboutsec2{
+        padding: 20px;
+        width: 100%;
+    }
+    .para{
+      font-size: 14px !important;
+    }
+    .img-box{
+      padding: 0px;
+    }
+    .left-col{
+    row-gap: 15px;
+    margin: 0;
+   }
+   .right-col{
+    row-gap: 15px;
+    margin: 0;
+   }
+   .courses-col{
+    padding: 0;
+   }
+   .testimonial{
+    padding-top: 50px;
+    padding-bottom:50px;
+   }
+   
+}
+ @media screen and (max-width:576px){
+    .slider-img{
+    height: 300px !important; 
+    }
+    .carousel-caption h1{
+      font-family: "Lato", sans-serif;
+      font-weight: 700;
+      font-size: 25px ;
+    }
+    .carousel-caption p{
+       font-family: "Open Sans", sans-serif;
+      font-size:14px;
+      width:100%;
+      padding: 0px 30px 0px;
+    }
+    .carousel-caption{
+      left: 0;
+      top: 20%;
+      right: 0;
+      bottom: 0;
+    }
+    .bannerBtn{
+    background-color: #2C3E50;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 500;
+   }
+    .about-img{
+    width: 100%;
+    height: 250px;
+    position: relative;
+   }
+   .aboutsec1{
+    padding: 10px;
+   }
+   .aboutimg1{
+    width: 250px;
+    height: 170px;
+   }
+   .aboutimg2{
+    width: 250px;
+    top: 100px;
+    height: 170px;
+   }
+    .aboutsec2{
+        padding: 15px;
+        width: 100%;
+    }
+    .right-col{
+      margin-top: 30px;
+    }
+    .para{
+      font-size: 14px !important;
+    }
+    .img-box{
+      padding: 0px;
+    }
+    .left-col{
+    margin: 0px;
+   }
+   .right-col{
+    padding-top: 15px;
+    margin: 0;
+   }
+   .courses-col{
+    padding: 0;
+   }
+   .testimonial-box{
+          padding:20px;
+   }
+   .arrow{
+    font-size: 25px;
+    background-color:#fff ;
+    padding-left: 5px;
+    padding-right: 5px;
+   }
+   .testimonial-card{
+    background-color: #2C3E50;
+    color: #fff;
+    /* margin-left: 100px;
+    margin-right: 100px; */
+    padding:20px 20px 20px 20px;
+   }
+    .testimonial-content{
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .adm-content{
+      padding-right: 10px !important;
+      padding-left: 10px !important;
+      margin-bottom: 20px !important;
+    }
+    .admission{
+      height: auto;
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+    .footer{
+      padding-bottom: 20px;
+    }
+    .sub-footer .col-12 p{
+       text-align: center !important;
+    }
+ }
+  
