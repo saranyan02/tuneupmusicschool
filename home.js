@@ -14,11 +14,11 @@ let sidemenu=document.getElementById("sidemenu")
             })
 
 const testimonial =[{review :"“The structured lessons and constant encouragement truly helped me build strong confidence in both practice sessions and stage performance.”"
-   , image : "profile image.png", name:"Meena" , studentRole:"Piano Student"},
+   , image : "images/profile image.png", name:"Meena" , studentRole:"Piano Student"},
 {review :"“I never thought I could play beautiful songs so quickly and easily. The supportive teachers here are absolutely amazing and inspiring.”"
-   , image : "t-2.jpg", name:"Ravi" , studentRole:"Guitar Student"},
+   , image : "images/t-2.jpg", name:"Ravi" , studentRole:"Guitar Student"},
 {review :"“My son absolutely loves the exciting drum classes, and the frequent stage performances truly gave him confidence like never experienced before.”"
-   , image : "t-3.jpg", name:"Arjun Parent" , studentRole:"drum Student"}]
+   , image : "images/t-3.jpg", name:"Arjun Parent" , studentRole:"drum Student"}]
    index=0
    let testimonialReview = document.getElementById("testimonialReview");
    let testimonialProfileImg=document.getElementById("testimonialProfileImg");
