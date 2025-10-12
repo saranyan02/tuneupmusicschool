@@ -30,7 +30,7 @@
    transform: scale(103%);
    transition-duration: 0.7s;
 }
-@media (max-width: 768px) {
+@media (max-width: 991px) {
     .ourcourses{
        padding-top: 50px;
        padding-bottom: 50px;

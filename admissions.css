@@ -79,7 +79,7 @@ th{
     background-color: #2C3E50 !important;
     color: #fff !important;
 }
-@media (max-width: 768px) {
+@media (max-width: 991px) {
     .form-sec .title{
     line-height:40px;
 }
